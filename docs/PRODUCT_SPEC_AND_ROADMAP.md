@@ -31,7 +31,9 @@ The prototype works end-to-end but has significant issues in every layer. Here's
 | Milestone tracking                          | Hardcoded; not connected to any reward signal for the AI                                                            |
 | Problem detection                           | Only checks power, water, budget — misses fire/crime/health coverage                                                |
 
-### Python Bridge (`governor_bridge.py`) — Too Fragile
+### Python Bridge (`governor_bridge.py`)
+
+The bridge is a Python script that manages the autonomous loop. It uses `uv` for dependency and environment management to ensure a consistent runtime.
 
 | What works             | What's broken or missing                                                                 |
 | ---------------------- | ---------------------------------------------------------------------------------------- |
@@ -261,11 +263,11 @@ LOOP (every N seconds):
 
 > **Goal:** Clean slate. Set up the project structure, tooling, and a working dev environment.
 
-- [ ] Create proper project directory structure
-- [ ] Set up a way to test Lua code changes without pushing to phone every time (mock/dry-run mode)
-- [ ] Write a `state.json` fixture file (realistic sample state) for testing prompts offline
-- [ ] Establish a simple test workflow: edit → test locally → push to phone → verify
-- [ ] Clean up and separate the v1 assistant code from the v2 governor code
+- [x] Create proper project directory structure
+- [x] Set up a way to test Lua code changes without pushing to phone every time (mock/dry-run mode)
+- [x] Write a `state.json` fixture file (realistic sample state) for testing prompts offline
+- [x] Establish a simple test workflow: edit → test locally → push to phone → verify
+- [x] Clean up and separate the v1 assistant code from the v2 governor code
 
 **Done when:** You can edit code and test prompt logic without touching the phone.
 

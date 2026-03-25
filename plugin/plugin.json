@@ -1,0 +1,14 @@
+[
+  {
+    "id": "$ai_governor_tool00",
+    "type": "tool",
+    "title": "AI Governor",
+    "text": "Autonomous AI city manager. Let Claude build and manage your city from scratch.",
+    "author": "AI Governor Plugin",
+    "category": "$cat_root00",
+    "script": "ai_governor.lua",
+    "ordinal": 1,
+    "privileged": true,
+    "frames": [{ "bmp": "icon.png" }]
+  }
+]

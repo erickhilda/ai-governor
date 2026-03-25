@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "version": "2.0.0",
+    "turn": 5,
+    "timestamp": 1678900000
+  },
+  "city": {
+    "name": "New Town",
+    "map_width": 128,
+    "map_height": 128,
+    "population": 120,
+    "money": 15000,
+    "income": 200,
+    "expenses": 50,
+    "speed": 1
+  },
+  "demand": {
+    "residential": 0.8,
+    "commercial": 0.2,
+    "industrial": 0.4
+  },
+  "satisfaction": {
+    "overall": 0.7,
+    "residential": 0.7,
+    "commercial": 0.6,
+    "industrial": 0.8
+  },
+  "infrastructure": {
+    "power_supply": 1000,
+    "power_demand": 200,
+    "water_supply": 1000,
+    "water_demand": 150,
+    "coverage": {
+      "fire": 0.5,
+      "police": 0.0,
+      "health": 0.0
+    }
+  },
+  "map_summary": {
+    "road_count": 50,
+    "zone_res_count": 20,
+    "zone_com_count": 5,
+    "zone_ind_count": 10,
+    "building_count": 3,
+    "empty_count": 1000,
+    "water_count": 200
+  },
+  "last_turn_results": {
+    "total": 3,
+    "succeeded": 2,
+    "failed": 1,
+    "failures": [
+      {
+        "action": "place_building",
+        "reason": "cannot_place_here",
+        "x": 10,
+        "y": 10
+      }
+    ]
+  },
+  "milestones": {
+    "reached": ["Hamlet"],
+    "next": {
+      "name": "Village",
+      "target": 500,
+      "remaining": 380
+    }
+  },
+  "problems": [
+    {
+      "type": "no_police",
+      "details": "Crime risk is high"
+    }
+  ]
+}

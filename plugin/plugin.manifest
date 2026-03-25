@@ -1,0 +1,9 @@
+{
+  "id": "4a651c93-2755-4fa4-8411-0c4faa88460d",
+  "version": 1,
+  "title": "AI Governor",
+  "text": "Autonomous city manager powered by Claude. Connects to a Python bridge via ADB.",
+  "author": "AI Governor Plugin",
+  "category": false,
+  "once": true
+}
